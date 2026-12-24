@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keep the notification's icons when the release build removes unused pictures: audio_service finds them by name.
+     Without its own button icons the background service never starts (checked by tool/check_apk_icons.py). -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_player,@drawable/ic_notif_*,@drawable/audio_service_*" />

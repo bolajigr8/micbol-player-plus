@@ -1,0 +1,37 @@
+# secrets — never commit
+android/key.properties
+android/key-plus.properties
+*.jks
+*.keystore
+.env
+.env.*
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# generated test files and logs
+test_media/
+tool/.verify-logs/
+
+# Flutter / Dart (flutter create adds more in S0)
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+coverage/
+*.iml
+.idea/
+.vscode/
+local.properties
+android/.gradle/
+android/captures/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# Flutter extras (S0)
+.pub-cache/
+.pub/
+*.log
+android/.kotlin/
+android/app/.cxx/

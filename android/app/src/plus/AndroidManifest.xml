@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- MICBOL Player Plus only (D-40). The Google Play edition never gets these. -->
+    <!-- Wi-Fi or mobile data? Only to recommend a smaller download on mobile data. No prompt. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="replace" />
+    <application>
+        <activity android:name=".MainActivity">
+            <!-- "Share → MICBOL Player Plus" from YouTube, Facebook, TikTok, Instagram, X, a browser … -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

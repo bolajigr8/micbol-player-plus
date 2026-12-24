@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- S8 splash logo (Android 7–11): the app icon as a rounded orange square. Android 12+ draws its own splash
+     from the app icon (values-v31/styles.xml). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ic_launcher_background" />
+            <corners android:radius="22dp" />
+        </shape>
+    </item>
+    <!-- The foreground is drawn on a 108-unit canvas of which 72 show: 96 dp shown → 144 dp canvas, 24 dp cut each side. -->
+    <item
+        android:bottom="-24dp"
+        android:drawable="@drawable/ic_launcher_foreground"
+        android:left="-24dp"
+        android:right="-24dp"
+        android:top="-24dp" />
+</layer-list>

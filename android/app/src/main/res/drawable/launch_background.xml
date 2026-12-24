@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- S8: app colour background + the logo in the middle while the app starts (Android 7–11). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/splash_background" />
+    <item
+        android:width="96dp"
+        android:height="96dp"
+        android:drawable="@drawable/splash_logo"
+        android:gravity="center" />
+    <!-- The app name near the bottom (Android 7–11; Android 12+ uses windowSplashScreenBrandingImage). -->
+    <item
+        android:width="200dp"
+        android:height="80dp"
+        android:bottom="48dp"
+        android:drawable="@drawable/splash_name"
+        android:gravity="bottom|center_horizontal" />
+</layer-list>

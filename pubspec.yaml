@@ -1,0 +1,52 @@
+name: micbol_player
+description: "MICBOL Player: plays any audio and video, and cuts audio."
+publish_to: 'none'
+
+# version: <shown version>+<build number = Android versionCode, always goes up by 1>
+# Change it only with: dart run tool/bump_version.dart patch|minor|major|build
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+# Every package is listed with its reason in docs/TOOLS.md (all free, checked 2026-12-10).
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State / screens (same pattern as ReadIn)
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.2.0
+
+  # Storage
+  shared_preferences: ^2.5.6
+
+  # Playback engine (libmpv) — plays almost every audio and video format
+  media_kit: ^1.2.6
+  media_kit_video: ^2.0.1
+  media_kit_libs_video: ^1.0.7
+
+  # Library (S2): remembered media list in a local database; read permission; app folder
+  drift: ^2.36.0
+  sqlite3: ^3.9.3
+  permission_handler: ^13.1.1
+  path_provider: ^2.1.6
+  path: ^1.9.1
+  # S3 background play: notification / lock screen (audio_service) + calls, headphones, focus (audio_session)
+  audio_service: ^0.18.19
+  audio_session: ^0.2.4
+  sherpa_onnx: ^2.0.4
+  pdfrx: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Generates the database code (PC only): dart run build_runner build
+  drift_dev: ^2.36.0
+  build_runner: ^2.17.1
+
+flutter:
+  # D-40: the Google Play edition is the default; the downloader edition is built with --flavor plus.
+  default-flavor: play
+  uses-material-design: true
